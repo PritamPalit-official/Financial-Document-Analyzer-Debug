@@ -18,6 +18,8 @@ Upload any financial PDF, ask a question, and receive structured AI-driven insig
 
 [🚀 Get Started](#-getting-started) · [📖 API Docs](#-api-documentation) · [🐛 Bug Fixes](#-bugs-identified--fixes) · [🔮 Roadmap](#-future-enhancements)
 
+
+**Live Streamlit App:** [https://pritampalit-official-financial-document-analyzer-deb-app-m3u3wg.streamlit.app/](https://pritampalit-official-financial-document-analyzer-deb-app-m3u3wg.streamlit.app/)
 </div>
 
 ---
